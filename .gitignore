@@ -1,0 +1,26 @@
+# Entornos
+.env
+.env.production
+.env.local
+
+# Node
+node_modules
+dist
+build
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# MacOS
+.DS_Store
+.Trashes
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+coverage/
